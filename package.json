@@ -41,6 +41,6 @@
     "type": "git",
     "url": "git+https://github.com/mateuszingano/airlock-migrate.git"
   },
-  "homepage": "https://shipsealed.com",
+  "homepage": "https://shipsealed.com/?utm_source=npm&utm_medium=referral&utm_campaign=airlock-migrate",
   "license": "MIT"
 }

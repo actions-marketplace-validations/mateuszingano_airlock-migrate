@@ -33,7 +33,7 @@ Only **fail** findings break the build. Warnings are printed for review.
 The tautology check evaluates *constant* and *reflexive* predicates statically. A
 predicate that is always-true only through a function or the auth token itself
 (`is_admin() OR true` with an unknown helper, `auth.uid() IS NOT NULL`) is policy
-*logic*, not migration text — run [Airlock RLS](https://shipsealed.com) against the
+*logic*, not migration text — run [Airlock RLS](https://shipsealed.com/?utm_source=readme&utm_medium=referral&utm_campaign=airlock-migrate) against the
 live database for that.
 
 **No false alarms by design.** Supabase's normal baseline grants (`GRANT ... TO
@@ -169,4 +169,4 @@ airlock-migrate --allow avatars_public_read,rule:drop_trigger
 
 ---
 
-Part of [ShipSealed](https://shipsealed.com) — ship apps that don't leak. MIT licensed.
+Part of [ShipSealed](https://shipsealed.com/?utm_source=readme&utm_medium=referral&utm_campaign=airlock-migrate) — ship apps that don't leak. MIT licensed.
